@@ -293,7 +293,7 @@ The build disables UPX, embeds file version metadata, and publishes the result w
 
 ## Author & Credits
 
-- Built & Maintained by **[Avatar (ShadowySphinX)](https://github.com/ShadowySphinX)**.
+- Built & Maintained by **[Avatar (prixel179)](https://github.com/prixel179)**.
 - Official Project Repository: [ShadowySphinX/Opencode-Unlimited-Limit-Bypass-](https://github.com/ShadowySphinX/Opencode-Unlimited-Limit-Bypass-)
 
 ---
